@@ -11,7 +11,7 @@ load_dotenv()
 
 from ag2 import Agent
 from ag2.config import OpenAIConfig
-from ag2.extensions.tools.search import WebzioNewsSearchToolkit
+from ag2_extensions.webzio import WebzioNewsSearchToolkit
 
 DEFAULT_PROMPT = (
     "Search Webz news for recent Nvidia supply-chain risk coverage "

@@ -14,7 +14,7 @@ An AG2 agent that searches global news with [Webz.io](https://webz.io) Contextua
 ## AG2 Features
 
 - [Agent](https://docs.ag2.ai/docs/user-guide/basic-concepts/introducing-agents/) — single researcher agent
-- [WebzioNewsSearchToolkit](https://docs.ag2.ai/docs/user-guide/extensions/tools/search/webzio/) — hosted Webz.io News Search MCP server
+- [WebzioNewsSearchToolkit](https://github.com/ag2ai/ag2-extensions/tree/main/ag2_extensions/webzio) — hosted Webz.io News Search MCP server (`ag2-extensions[webzio]`)
 - [MCPToolkit](https://docs.ag2.ai/docs/user-guide/tools/mcp_servers/) — client-side MCP used under the hood
 
 ## Tags
@@ -28,7 +28,7 @@ TAGS: news-search, webzio, webz, mcp, research-assistant, tools, automation
 - Python 3.10+
 - An [OpenAI API key](https://platform.openai.com/api-keys)
 - A [Webz.io API token](https://webz.io) (same token as the News Search API)
-- An AG2 release that includes `WebzioNewsSearchToolkit` (see [ag2ai/ag2#3232](https://github.com/ag2ai/ag2/pull/3232))
+- [`ag2-extensions[webzio]`](https://github.com/ag2ai/ag2-extensions) (see [ag2ai/ag2-extensions#13](https://github.com/ag2ai/ag2-extensions/pull/13); until that merges, install from the PR branch archive URL in `requirements.txt`)
 
 ### Setup
 

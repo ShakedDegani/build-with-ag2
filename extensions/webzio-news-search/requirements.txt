@@ -1,2 +1,4 @@
-ag2[openai,mcp]>=1.0
+ag2[openai,mcp]>=1.4.4,<2
+# Pin to the extensions PR branch until https://github.com/ag2ai/ag2-extensions/pull/13 merges; then use main or PyPI.
+ag2-extensions[webzio] @ https://github.com/ShakedDegani/ag2-extensions/archive/refs/heads/feat/webzio-news-search.zip
 python-dotenv
